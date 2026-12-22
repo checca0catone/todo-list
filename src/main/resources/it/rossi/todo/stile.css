@@ -1,0 +1,34 @@
+.root {
+    -fx-font-size: 14px;
+    -fx-accent: #3454d1;
+    -fx-focus-color: #3454d1;
+}
+.radice { -fx-background-color: #edf0f7; -fx-padding: 18; }
+
+.testata { -fx-background-color: #202b4a; -fx-background-radius: 12; -fx-padding: 16; }
+.testata .label { -fx-text-fill: white; }
+.testata .titolo { -fx-font-size: 26px; -fx-font-weight: bold; }
+.progress-bar { -fx-accent: #48b585; }
+
+.riquadro { -fx-background-color: white; -fx-background-radius: 10; -fx-padding: 12; }
+
+.button { -fx-background-color: white; -fx-border-color: #c5cbdc;
+    -fx-background-radius: 6; -fx-border-radius: 6; -fx-cursor: hand; }
+.button:hover, .button:focused { -fx-border-color: #3454d1; }
+.button.principale { -fx-background-color: #3454d1; -fx-text-fill: white; }
+
+.list-view { -fx-background-color: white; -fx-background-radius: 8; }
+.list-cell { -fx-background-color: white; -fx-padding: 10;
+    -fx-border-color: transparent transparent #e3e6ef transparent; }
+.list-cell:filled:selected { -fx-background-color: #dfe6ff; }
+
+.list-cell .descrizione { -fx-text-fill: #202b4a; -fx-font-weight: bold; }
+.list-cell .descrizione.fatta { -fx-text-fill: #7b8299; }
+.descrizione.fatta .text { -fx-strikethrough: true; }
+.list-cell .data { -fx-text-fill: #667088; -fx-font-size: 12px; }
+.list-cell .data.scaduta { -fx-text-fill: #c0362c; }
+
+.list-cell .priorita { -fx-padding: 3 10; -fx-background-radius: 10; -fx-font-size: 11px; }
+.list-cell .alta { -fx-background-color: #fbe0de; -fx-text-fill: #9e2a22; }
+.list-cell .media { -fx-background-color: #fcefcf; -fx-text-fill: #7a5600; }
+.list-cell .bassa { -fx-background-color: #dcf1e6; -fx-text-fill: #1f6b47; }
